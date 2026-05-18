@@ -1,0 +1,44 @@
+# Environment
+.env
+.venv/
+venv/
+node_modules/
+
+# Build outputs
+dist/
+build/
+target/
+coverage/
+*.egg-info/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and temp
+logs/
+tmp/
+temp/
+*.log
+*.tmp
+*.temp
+
+# Round metadata (never publish)
+score.json
+discoveries.md
+progress.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (regenerate from seeds)
+data/*.json
+data/*.yaml
